@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Agregar disco";
+}
+<h1>@ViewData["Title"]</h1>
+
+@if(ViewBag.existe == true) {
+    <p>@ViewBag.Error</p> 
+}
+
+<form asp-action="GuardarDiscoNuevo" method="POST">
+
+    <label>Titulo</label>
+    <input type="text" name="Titulo" required />
+
+    <label>Artista</label>
+    <input type="text" name="Artista" required />
+
+    <label>Productor</label>
+    <input type="text" name="Productor" required />
+
+    <label>Genero</label>
+    <input type="text" name="Genero" required />
+
+    <label>URL de la Caratula</label>
+    <input type="text" name="caratulaUrl" required />
+
+    <button type="submit">Guardar</button>
+    
+
+</form>

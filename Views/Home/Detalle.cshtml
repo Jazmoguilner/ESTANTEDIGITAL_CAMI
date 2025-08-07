@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Estante Digital";
+
+    Disco detalleDisco = ViewBag.Disco;
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Detalle del disco</p>
+
+<h2>Titulo: @detalleDisco.Titulo</h2>
+<h2>Artista: @detalleDisco.Artista</h2>
+<h2>Productor: @detalleDisco.Productor</h2>
+<h2>Genero: @detalleDisco.Genero</h2>
+<img src=@detalleDisco.CaratulaUrl />
+

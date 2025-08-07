@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Estante Digital";
+
+    List<Disco> ListadoDeDiscos = ViewBag.Discos;
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Listado de discos</p>
+
+<ul>
+    @foreach(Disco Item in ListadoDeDiscos){
+        <div>
+            <img src=@Item.CaratulaUrl width="50"/>
+            <li>@Item.Titulo</li>
+            <li>@Item.Artista</li>
+            <a href="/home/Detalle/@Item.Id">Detalle</a>
+                 
+        </div>
+    }
+</ul>
