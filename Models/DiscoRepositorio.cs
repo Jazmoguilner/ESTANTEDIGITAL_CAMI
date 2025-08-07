@@ -51,4 +51,24 @@ public static class DiscoRepositorio
             return existeDisco;
          }
     }
+
+    public static Disco ObtenerTemas (int id)
+    {
+         using (var db = new SqlConnection(_connectionString))
+    {
+        // el disco por ID
+        Disco disco = db.QueryFirstOrDefault<Disco>(
+            "SELECT * FROM Discos WHERE id = @id", new { id });
+
+        if (disco != null)
+        {
+            List<Tema> temas = db.Query<Tema>(
+                "SELECT * FROM Temas WHERE id_disco = @id", new { id }).ToList();
+            disco.Temas = temas;
+        }
+
+        return disco;
+    }
+    }
+
 }

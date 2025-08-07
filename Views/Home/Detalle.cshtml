@@ -5,11 +5,27 @@
 }
 <h1>@ViewData["Title"]</h1>
 
+@if(ViewBag.Existe2 == true) {
+    <p>@ViewBag.Error2</p> 
+}
+
 <p>Detalle del disco</p>
 
 <h2>Titulo: @detalleDisco.Titulo</h2>
 <h2>Artista: @detalleDisco.Artista</h2>
 <h2>Productor: @detalleDisco.Productor</h2>
 <h2>Genero: @detalleDisco.Genero</h2>
+<h2>Temas:</h2>
+<ul>
+      @foreach (Tema tema in detalleDisco.Temas)
+    {
+    <li>@tema.Nombre</li>
+    }
+
+    </ul>
+        else
+    {
+    <p>No hay temas cargados para este disco.</p>
+    }
 <img src=@detalleDisco.CaratulaUrl />
 

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "InXab4TFojE=",
+  "dgSpecHash": "HxXVARnYPXV0iLv9j7SvFIi+OmmiZdqhNCw0iw4KvQMgjxesD/4jch2OhsTnJiNc2W7MxmCWMee/LJOTgV6SjA==",
   "success": true,
-  "projectFilePath": "C:\\Users\\48592202\\Downloads\\EstanteDigital_previa-main\\EstanteDigital_previa-main\\PREVIA SQL + VSC\\PREVIA SQL + VSC\\EstanteDigitalPrevia\\EstanteDigitalPrevia.csproj",
+  "projectFilePath": "C:\\Users\\48592202\\Desktop\\ESTANTEDIGITAL_CAMI\\EstanteDigitalPrevia.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\48592202\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\48592202\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
@@ -48,16 +48,18 @@
     "C:\\Users\\48592202\\.nuget\\packages\\system.text.encoding.codepages\\6.0.0\\system.text.encoding.codepages.6.0.0.nupkg.sha512",
     "C:\\Users\\48592202\\.nuget\\packages\\system.text.encodings.web\\6.0.0\\system.text.encodings.web.6.0.0.nupkg.sha512",
     "C:\\Users\\48592202\\.nuget\\packages\\system.text.json\\4.7.2\\system.text.json.4.7.2.nupkg.sha512",
-    "C:\\Users\\48592202\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512"
+    "C:\\Users\\48592202\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512",
+    "C:\\Users\\48592202\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\48592202\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\48592202\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\48592202\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.20\\microsoft.netcore.app.host.win-x64.7.0.20.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "El paquete \"Microsoft.Data.SqlClient\" 5.1.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-98g6-xh36-x2p7",
-      "projectPath": "C:\\Users\\48592202\\Downloads\\EstanteDigital_previa-main\\EstanteDigital_previa-main\\PREVIA SQL + VSC\\PREVIA SQL + VSC\\EstanteDigitalPrevia\\EstanteDigitalPrevia.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\48592202\\Downloads\\EstanteDigital_previa-main\\EstanteDigital_previa-main\\PREVIA SQL + VSC\\PREVIA SQL + VSC\\EstanteDigitalPrevia\\EstanteDigitalPrevia.csproj",
+      "message": "El paquete \"Microsoft.Data.SqlClient\" 5.1.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-98g6-xh36-x2p7",
       "libraryId": "Microsoft.Data.SqlClient",
       "targetGraphs": [
         "net7.0"

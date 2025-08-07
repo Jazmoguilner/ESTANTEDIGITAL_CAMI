@@ -72,4 +72,17 @@ public class HomeController : Controller
     {
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
+
+    public IActionResult ObtenerTemas (int id)
+    {
+       var disco = DiscoRepositorio.ObtenerTemas(id);
+    if (disco == null)
+    {
+         ViewBag.Error2 = "no se encontro";
+    }
+
+    return View("Detalle"); 
+    }
+
+
 }

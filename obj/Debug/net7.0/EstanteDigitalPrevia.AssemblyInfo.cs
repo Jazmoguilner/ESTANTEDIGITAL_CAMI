@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EstanteDigitalPrevia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9bcd96827d68bccb2d8af6a3f9c765bdffadd133")]
 [assembly: System.Reflection.AssemblyProductAttribute("EstanteDigitalPrevia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EstanteDigitalPrevia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
