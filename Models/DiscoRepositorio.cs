@@ -37,8 +37,8 @@ public static class DiscoRepositorio
     public static void GuardarDisco(Disco disco){
         using (var db = new SqlConnection(_connectionString))
         {
-            string query = @"INSERT INTO discos(titulo, artista, genero, productor, caratulaUrl)
-                            VALUES (@Titulo, @Artista, @Genero, @Productor, @CaratulaUrl)";
+            string query = @"INSERT INTO discos(titulo, artista, genero, productor, caratulaUrl, fechalanzamineto)
+                            VALUES (@Titulo, @Artista, @Genero, @Productor, @CaratulaUrl, @FechaLanzamiento )";
         
             db.Execute(query, disco);
         } 

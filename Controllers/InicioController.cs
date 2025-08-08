@@ -27,6 +27,8 @@ public class HomeController : Controller
         return View();
     }
 
+    
+
 
 
     public IActionResult AgregarDisco()
@@ -37,7 +39,7 @@ public class HomeController : Controller
     [HttpPost]
     public IActionResult GuardarDiscoNuevo(Disco disco){
         Console.WriteLine("GUARADR..." + disco.Titulo);
-
+        Console.WriteLine(disco.FechaLanzamiento);
         bool ExisteDisco = DiscoRepositorio.ExisteTituloDisco(disco.Titulo);
                 Console.WriteLine(ExisteDisco);
         if (ExisteDisco)
@@ -63,6 +65,7 @@ public class HomeController : Controller
     {
         List<Disco> discos = DiscoRepositorio.ObtenerTodos();
         ViewBag.Discos = discos;
+        Console.WriteLine(discos[0].FechaLanzamiento);
 
         return View();
     }
@@ -73,16 +76,5 @@ public class HomeController : Controller
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
 
-    public IActionResult ObtenerTemas (int id)
-    {
-       var disco = DiscoRepositorio.ObtenerTemas(id);
-    if (disco == null)
-    {
-         ViewBag.Error2 = "no se encontro";
-    }
-
-    return View("Detalle"); 
-    }
-
-
+   
 }

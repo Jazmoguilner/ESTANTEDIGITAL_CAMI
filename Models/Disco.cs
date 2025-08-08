@@ -8,6 +8,7 @@ namespace EstanteDigitalPrevia.Models
         public string Genero { get; set; }
         public string Productor { get; set; }
         public string CaratulaUrl { get; set; }
+        public DateTime FechaLanzamiento {get; set;}
         public List<Tema> Temas { get; set; } = new();
     }
 
